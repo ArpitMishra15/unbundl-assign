@@ -1,0 +1,46 @@
+:root {
+    --off-white-color: #FFF9F4;
+    --cream-color: #FFE0C4;
+    --orange-color: #F58420;  
+    --orange2-color: #DE6F0D; 
+    --dark-blue-color: #112230;
+    --dark-brown-color: #462512;
+
+}
+
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  padding: 40px;
+}
+
+/* Right section with image */
+.image-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.image-wrapper img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+/* Button placed over image */
+.image-wrapper .btn.appointment {
+  position: absolute;
+  bottom: 20px;   /* adjust vertical position */
+  left: 20px;     /* adjust horizontal position */
+  background: #f58220;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.image-wrapper .btn.appointment:hover {
+  background: #d96b10;
+}
